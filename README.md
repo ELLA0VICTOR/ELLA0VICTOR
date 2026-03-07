@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hey, I'm Ella Victor 👋<br><br>I build things that shouldn't work on paper, then make them work anyway.<br><br>## What I Do<br><br>I learn by building. If it doesn't work, I figure out why. If it does work, I figure out how to make it better.<br><br>Currently studying Mechatronics Engineering at Federal University of Technology, Minna. Building software between lectures.<br><br>## Stack I've Lived In<br><br>**Frontend:** React, Next.js, TailwindCSS, TypeScript  <br>**Backend:** Node.js, Express, Django, Python  <br>**Blockchain:** Solidity, Web3.js, Ethers.js, FHEVM  <br>**DevOps:** Docker, Git, GCP  <br><br>## Philosophy<br><br>Web2 taught me how to build fast. Web3 taught me how to build trustless.<br><br>Studying Mechatronics Engineering at Federal University of Technology, Minna.
+# Hey, I'm Ella Victor 👋<br><br>I build things that shouldn't work on paper, then make them work anyway.<br><br>## What I Do<br><br>I learn by building. If it doesn't work, I figure out why. If it does work, I figure out how to make it better.<br><br>## Stack I've Lived In<br><br>**Frontend:** React, Next.js, TailwindCSS, TypeScript  <br>**Backend:** Node.js, Express, Django, Python  <br>**Blockchain:** Solidity, Web3.js, Ethers.js, FHEVM  <br>**DevOps:** Docker, Git, GCP
 
 
 ## 🌐 Socials:
