@@ -1,5 +1,13 @@
-# 💫 About Me:
-# Hey, I'm Ella Victor 👋<br><br>I build things that shouldn't work on paper, then make them work anyway.<br><br>## What I Do<br><br>I learn by building. If it doesn't work, I figure out why. If it does work, I figure out how to make it better.<br><br>## Stack I've Lived In<br><br>**Frontend:** React, Next.js, TailwindCSS, TypeScript  <br>**Backend:** Node.js, Express, Django, Python  <br>**Blockchain:** Solidity, Web3.js, Ethers.js, FHEVM  <br>**DevOps:** Docker, Git, GCP
+# About Me:
+Hey, I'm Ella Victor 👋
+I build things that shouldn't work on paper, then make them work anyway.
+What I Do
+I learn by building. If it doesn't work, I figure out why. If it does work, I figure out how to make it better.
+Stack I've Lived In
+Frontend: React, Next.js, TailwindCSS, TypeScript
+Backend: Node.js, Express, Django, Python
+Blockchain: Solidity, Web3.js, Ethers.js, FHEVM
+DevOps: Docker, Git, GCP
 
 
 ## 🌐 Socials:
