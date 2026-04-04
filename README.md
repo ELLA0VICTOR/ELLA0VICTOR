@@ -2,23 +2,7 @@
 
 Hey, I'm Ella Victor 👋
 
-I build things that shouldn't work on paper, then make them work anyway.
-
-## What I Do
-
-I learn by building. If it doesn't work, I figure out why.  
-If it does work, I figure out how to make it better.
-
-## Stack I've Lived In
-
-Frontend: React, Next.js, TailwindCSS, TypeScript  
-
-Backend: Node.js, Express, Django, Python  
-
-Blockchain: Solidity, Web3.js, Ethers.js, FHEVM  
-
-DevOps: Docker, Git, GCP
-
+I build things
 
 ## 🌐 Socials:
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Viktor_ella_) 
